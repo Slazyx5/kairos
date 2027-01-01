@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,33209,e=>{"use strict";var t=e.i(43476),i=e.i(71645),s=e.i(18566),u=e.i(5312);function r(){let e=(0,s.useSearchParams)().get("id")??"";return(0,t.jsx)(u.f,{id:e,full:!0},e)}e.s(["default",0,function(){return(0,t.jsx)(i.Suspense,{children:(0,t.jsx)(r,{})})}])}]);
